@@ -53,3 +53,7 @@ dkms.conf
 
 # debug information files
 *.dwo
+*.txt
+*.s
+1
+2
